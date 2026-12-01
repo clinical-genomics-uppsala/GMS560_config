@@ -1,6 +1,6 @@
 # Samlad källista (D14): allt pipelinen behöver enligt Marvins produktionsconfig,
 # med Marvin-sökväg (url), plats i den gemensamma strukturen (path) och md5.
-# 25 poster har checksum: null - kör tools/fill_checksums.py på Marvin.
+# 89 poster har checksum: null - kör tools/fill_checksums.py på Marvin.
 # Genererad av tools/build_reference_tree.py; checkas in som
 # config/references/sources/marvin.yaml på pipelinens harmonize-branch.
 annotate_cnv:
@@ -9,6 +9,11 @@ annotate_cnv:
     path: pipelines/gms560/capture_kits/cnv_amp_genes_240307.bed
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/cnv_amp_genes_240307.bed
+  cnv_amp_genes_2:
+    checksum: null
+    path: pipelines/gms560/capture_kits/cnv_amp_genes_hg38_240307.bed
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/cnv_amp_genes_hg38_240307.bed
   cnv_loh_genes:
     checksum: 38d3acbe99bb9626ccc0ab1815b6e35b
     path: pipelines/gms560/capture_kits/cnv_loh_genes.bed
@@ -19,12 +24,32 @@ annotate_cnv:
     path: pipelines/gms560/capture_kits/cnv_loh_genes_240618.bed
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/cnv_loh_genes_240618.bed
+  cnv_loh_genes_all_2:
+    checksum: null
+    path: pipelines/gms560/capture_kits/cnv_loh_genes_240618_hg38.bed
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/cnv_loh_genes_240618_hg38.bed
   cnv_loh_genes_validated:
     checksum: 2f72bf8e05124335ffc2adf860cd13c8
     path: pipelines/gms560/capture_kits/cnv_loh_uppsala_genes.bed
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/cnv_loh_uppsala_genes.bed
+  cnv_loh_genes_validated_2:
+    checksum: null
+    path: pipelines/gms560/capture_kits/cnv_loh_uppsala_genes_hg38.bed
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/cnv_loh_uppsala_genes_hg38.bed
 arriba:
+  assembly:
+    checksum: null
+    path: GRCh38/genome/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta
+    type: file
+    url: file:/data/ref_genomes/GRCh38/GRCh38-GIABv3/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta
+  blacklist:
+    checksum: null
+    path: GRCh38/annotation/arriba/blacklist_hg38_GRCh38_v2.3.0.tsv.gz
+    type: file
+    url: file:/data/ref_data/arriba/arriba_v2.3.0/database/blacklist_hg38_GRCh38_v2.3.0.tsv.gz
   data_folder:
     content_checksum:
       blacklist_hg19_hs37d5_GRCh37_v2.3.0.tsv.gz: ca7b0b42ec2498814a5c408a5477e052
@@ -34,20 +59,56 @@ arriba:
     path: hg19/annotation/arriba
     type: folder
     url: file:/data/ref_data/arriba/arriba_v2.3.0/database
+  extra:
+    checksum: null
+    path: GRCh38/annotation/arriba/known_fusions_hg38_GRCh38_v2.3.0.tsv.gz
+    type: file
+    url: file:/data/ref_data/arriba/arriba_v2.3.0/database/known_fusions_hg38_GRCh38_v2.3.0.tsv.gz
+  extra_2:
+    checksum: null
+    path: GRCh38/annotation/arriba/protein_domains_hg38_GRCh38_v2.3.0.gff3
+    type: file
+    url: file:/data/ref_data/arriba/arriba_v2.3.0/database/protein_domains_hg38_GRCh38_v2.3.0.gff3
+arriba_draw_fusion:
+  cytobands:
+    checksum: null
+    path: GRCh38/annotation/arriba/cytobands_hg38_GRCh38_v2.3.0.tsv
+    type: file
+    url: file:/data/ref_data/arriba/arriba_v2.3.0/database/cytobands_hg38_GRCh38_v2.3.0.tsv
 bcftools_annotate:
   annotation_db:
     checksum: 1eb85e09195f0092e389510b40765f5e
     path: hg19/annotation/gnomad/small_exac_common_3.hg19.vcf.gz
     type: file
     url: file:/data/ref_genomes/GNOMAD/small_exac_common_3.hg19.vcf.gz
+  annotation_db_2:
+    checksum: null
+    path: GRCh38/annotation/gnomad/small_exac_common_3.hg38.vcf.gz
+    type: file
+    url: file:/ref_data/GNOMAD/small_exac_common_3.hg38.vcf.gz
+  annotation_db_tbi:
+    checksum: null
+    path: GRCh38/annotation/gnomad/small_exac_common_3.hg38.vcf.gz.tbi
+    type: file
+    url: file:/ref_data/GNOMAD/small_exac_common_3.hg38.vcf.gz.tbi
 bcftools_filter_exclude_region:
   blacklist:
     checksum: 0e6ad6718e87594732814608a595888b
     path: pipelines/gms560/capture_kits/cnvkit_germline_blacklist_20240613.bed
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/cnvkit_germline_blacklist_20240613.bed
+  blacklist_2:
+    checksum: null
+    path: pipelines/gms560/capture_kits/cnvkit_germline_blacklist_20260813_hg38_GMS-Solid.bed
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/cnvkit_germline_blacklist_20260813_hg38_GMS-Solid.bed
 bcftools_filter_include_region:
   exon:
+    checksum: null
+    path: pipelines/gms560/capture_kits/GMS_Solid_target_annotated_hg38.padded_exons.20260826.bed
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/GMS_Solid_target_annotated_hg38.padded_exons.20260826.bed
+  exon_2:
     checksum: c85f3369444cd6f27a397eef0a24fff9
     path: pipelines/gms560/capture_kits/pool1_pool2.sort.merged.padded20.cnv200.hg19.split_fusion_genes.MUC6_31_rm.exon_only.reannotated.230222.bed
     type: file
@@ -58,6 +119,11 @@ bcftools_id_snps:
     path: pipelines/gms560/capture_kits/ID_SNPs.bed
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_RNA_DATA/bed/ID_SNPs.bed
+  snps_bed_2:
+    checksum: null
+    path: pipelines/gms560/capture_kits/ID_SNPs_hg38_GMS-Solid.bed
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_RNA_DATA/bed/ID_SNPs_hg38_GMS-Solid.bed
 bwa:
   amb:
     checksum: b1998db7fbda653133fa278cd9b1e61b
@@ -84,12 +150,58 @@ bwa:
     path: unclassified/gms560/hg19.with.mt.sa
     type: file
     url: file:/data/ref_genomes/hg19/bwa/BWA_0.7.10_refseq/hg19.with.mt.sa
+bwa_mem:
+  amb:
+    checksum: null
+    path: GRCh38/genome/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.amb
+    type: file
+    url: file:/data/ref_genomes/GRCh38/GRCh38-GIABv3/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.amb
+  ann:
+    checksum: null
+    path: GRCh38/genome/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.ann
+    type: file
+    url: file:/data/ref_genomes/GRCh38/GRCh38-GIABv3/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.ann
+  bwt:
+    checksum: null
+    path: GRCh38/genome/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.bwt
+    type: file
+    url: file:/data/ref_genomes/GRCh38/GRCh38-GIABv3/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.bwt
+  pac:
+    checksum: null
+    path: GRCh38/genome/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.pac
+    type: file
+    url: file:/data/ref_genomes/GRCh38/GRCh38-GIABv3/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.pac
+  sa:
+    checksum: null
+    path: GRCh38/genome/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.sa
+    type: file
+    url: file:/data/ref_genomes/GRCh38/GRCh38-GIABv3/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.sa
 bwa_mem2:
-  0123_hg19_with_mt_fasta_0123:
+  '0123':
+    checksum: null
+    path: GRCh38/genome/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.0123
+    type: file
+    url: file:/data/ref_genomes/GRCh38/bwa_mem2/bwa-mem2_2.3_GRCh38-GIABv3/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.0123
+  0123_amb:
+    checksum: null
+    path: GRCh38/genome/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.amb
+    type: file
+    url: file:/data/ref_genomes/GRCh38/bwa_mem2/bwa-mem2_2.3_GRCh38-GIABv3/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.amb
+  0123_ann:
+    checksum: null
+    path: GRCh38/genome/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.ann
+    type: file
+    url: file:/data/ref_genomes/GRCh38/bwa_mem2/bwa-mem2_2.3_GRCh38-GIABv3/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.ann
+  0123_hg19_with_mt_fasta:
     checksum: null
     path: hg19/index/bwa-mem2/hg19.with.mt/hg19.with.mt.fasta.0123
     type: file
     url: file:/data/ref_genomes/hg19/bwa_mem2/bwa-mem2_2.3_refseq/hg19.with.mt.fasta.0123
+  0123_pac:
+    checksum: null
+    path: GRCh38/genome/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.pac
+    type: file
+    url: file:/data/ref_genomes/GRCh38/bwa_mem2/bwa-mem2_2.3_GRCh38-GIABv3/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.pac
   amb_hg19_with_mt_fasta_amb:
     checksum: null
     path: hg19/index/bwa-mem2/hg19.with.mt/hg19.with.mt.fasta.amb
@@ -100,7 +212,12 @@ bwa_mem2:
     path: hg19/index/bwa-mem2/hg19.with.mt/hg19.with.mt.fasta.ann
     type: file
     url: file:/data/ref_genomes/hg19/bwa_mem2/bwa-mem2_2.3_refseq/hg19.with.mt.fasta.ann
-  bwt_hg19_with_mt_fasta_bwt_2bit_64:
+  bwt:
+    checksum: null
+    path: GRCh38/genome/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.bwt.2bit.64
+    type: file
+    url: file:/data/ref_genomes/GRCh38/bwa_mem2/bwa-mem2_2.3_GRCh38-GIABv3/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.bwt.2bit.64
+  bwt_hg19_with_mt_fasta_bwt_2bit:
     checksum: null
     path: hg19/index/bwa-mem2/hg19.with.mt/hg19.with.mt.fasta.bwt.2bit.64
     type: file
@@ -116,17 +233,32 @@ call_small_cnv_amplifications:
     path: pipelines/gms560/misc/cnv_amplification_genes_240307.tsv
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/cnv_amplification_genes_240307.tsv
+  regions_file_2:
+    checksum: null
+    path: pipelines/gms560/misc/cnv_amplification_genes_hg38_240307.tsv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/cnv_amplification_genes_hg38_240307.tsv
 call_small_cnv_deletions:
   blacklist:
     checksum: 019763e1b79682a56074a3f53a73d149
     path: pipelines/gms560/misc/small_deletions_caller_blacklist.tsv
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/small_deletions_caller_blacklist.tsv
+  blacklist_2:
+    checksum: null
+    path: pipelines/gms560/misc/small_deletions_caller_blacklist_hg38.tsv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/small_deletions_caller_blacklist_hg38.tsv
   regions_file:
     checksum: e94adedc10b49b5a5a990ee0f938239d
     path: pipelines/gms560/misc/cnv_deletion_genes_240618.tsv
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/cnv_deletion_genes_240618.tsv
+  regions_file_2:
+    checksum: null
+    path: pipelines/gms560/misc/cnv_deletion_genes_240618_hg38.tsv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/cnv_deletion_genes_240618_hg38.tsv
 chip_annotation:
   chip_genes_file:
     checksum: null
@@ -159,6 +291,11 @@ cnv_tsv_report:
     path: hg19/annotation/other/chromosome_arm_size.tsv
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/chromosome_arm_size.tsv
+  chrom_arm_size_2:
+    checksum: null
+    path: GRCh38/annotation/other/chromosome_arm_size_hg38.tsv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/chromosome_arm_size_hg38.tsv
 cnvkit:
   normal_reference:
     checksum: a2b846a0e94e59faca2102a576d76fb3
@@ -171,21 +308,26 @@ cnvkit:
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/PoN/cnvkit_nextseq2000_23_HRD.cnn
 cnvkit_batch:
+  normal_reference:
+    checksum: null
+    path: pipelines/gms560/pon/cnvkit_novaseqX_GMS-Solid_Uppsala_8_hg38.tsv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/PoN/cnvkit_novaseqX_GMS-Solid_Uppsala_8_hg38.tsv
   normal_reference_cnvkit_cfDNA_nextseq2000_24_260928_cnn:
     checksum: null
     path: pipelines/gms560/pon/cnvkit_cfDNA_nextseq2000_24_260928.cnn
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/PoN/cnvkit_cfDNA_nextseq2000_24_260928.cnn
-  normal_reference_ctdna:
-    checksum: ebb8bfd2fba4f8de5e4c945e7e686f95
-    path: pipelines/gms560/pon/cnvkit_cfDNA_nextseq2000_24.cnn
-    type: file
-    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/PoN/cnvkit_cfDNA_nextseq2000_24.cnn
   normal_reference_novaseqX:
     checksum: de50b7d3a00796e6115c7c6bac268659
     path: pipelines/gms560/pon/cnvkit_novaseqX_24_updated.cnn
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/PoN/cnvkit_novaseqX_24_updated.cnn
+ctat_splicing_call:
+  ctat_genome_lib_path:
+    path: GRCh38/annotation/ctat/ctat_genome_lib_build_dir
+    type: folder
+    url: file:/data/ref_genomes/GRCh38/star_fusion/GRCh38_gencode_v37_CTAT_lib_Mar012021.plug-n-play/ctat_genome_lib_build_dir
 ctat_splicing_filter:
   filtering-file:
     checksum: 9effc6913b16056753ba54a36b26ebcc
@@ -213,12 +355,38 @@ estimate_ctdna_fraction:
     path: pipelines/gms560/capture_kits/windowmaskSdust_repetetive_regions.bed
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/annotation/windowmaskSdust_repetetive_regions.bed
+  problematic_regions_beds:
+    '0':
+      checksum: null
+      path: pipelines/gms560/capture_kits/ENCODE_problematic_regions_hg38.bed
+      type: file
+      url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/annotation/ENCODE_problematic_regions_hg38.bed
+    '1':
+      checksum: null
+      path: pipelines/gms560/capture_kits/segmental_dup_regions_hg38.bed
+      type: file
+      url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/annotation/segmental_dup_regions_hg38.bed
+    '2':
+      checksum: null
+      path: pipelines/gms560/capture_kits/simple_repeat_regions_hg38.bed
+      type: file
+      url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/annotation/simple_repeat_regions_hg38.bed
+    '3':
+      checksum: null
+      path: pipelines/gms560/capture_kits/windowmaskSdust_repetetive_regions_hg38.bed
+      type: file
+      url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/annotation/windowmaskSdust_repetetive_regions_hg38.bed
 exon_skipping:
   design_bed:
     checksum: 7fe64299477aa4b6a5f5783cce9fa30f
     path: pipelines/gms560/capture_kits/Twist_RNA_Design5.annotated.bed
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_RNA_DATA/bed/Twist_RNA_Design5.annotated.bed
+  design_bed_2:
+    checksum: null
+    path: pipelines/gms560/capture_kits/Twist_RNA_Design5.annotated.hg38.bed
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_RNA_DATA/bed/Twist_RNA_Design5.annotated.hg38.bed
 filter_fuseq_wes:
   gene_fusion_black_list:
     checksum: 21f8b965c1404f6ec4088d3816421809
@@ -231,6 +399,11 @@ filter_fuseq_wes:
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/fuseq_wes/fuseq_wes_gene_white_list.txt
   gtf:
+    checksum: null
+    path: GRCh38/annotation/refgene/hg38.refGene.gtf
+    type: file
+    url: file:/data/ref_genomes/GRCh38/gtf/hg38.refGene.gtf
+  gtf_2:
     checksum: 57b812f0595dc8a446ca81fe568e142d
     path: hg19/annotation/arriba/hg19.refGene.gtf
     type: file
@@ -272,11 +445,26 @@ fragmentomics_metrics:
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/fragmentomics/Homo_sapiens_meta_clusters_hg19_midpoint_top5k_sorted.bed.gz.tbi
 fuseq_wes:
+  gtfSqlite:
+    checksum: null
+    path: GRCh38/annotation/other/UCSC_hg38_wes_contigSize3000_bigLen130000_r100.sqlite
+    type: file
+    url: file:/data/ref_data/fuseq_wes/UCSC_hg38_wes_contigSize3000_bigLen130000_r100.sqlite
+  paralogdb:
+    checksum: null
+    path: pipelines/gms560/pon/ensmbl_paralogs_grch38.RData
+    type: file
+    url: file:/data/ref_data/fuseq_wes/ensmbl_paralogs_grch38.RData
   params:
     checksum: d2e6d449027c49e24f026261082fa5bb
     path: pipelines/gms560/misc/fuseq_params.txt
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/fuseq_wes/fuseq_params.txt
+  ref_json:
+    checksum: null
+    path: unclassified/gms560/UCSC_hg38_wes_contigSize3000_bigLen130000_r100.json
+    type: file
+    url: file:/data/ref_data/fuseq_wes/UCSC_hg38_wes_contigSize3000_bigLen130000_r100.json
   reference:
     content_checksum:
       Mitelman_fusiondb.RData: e4fbf81b5b02b9fe201161d324405822
@@ -465,21 +653,26 @@ fusioncatcher:
     url: file:/data/ref_data/fusioncatcher/human_v102/human_v102
 gatk_collect_allelic_counts:
   SNP_interval:
+    checksum: null
+    path: hg19/annotation/gnomad/GMS_Solid_backbone_GnomAD_sites.fixed.interval_list
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/GMS_Solid_backbone_GnomAD_sites.fixed.interval_list
+  SNP_interval_2:
     checksum: 47cee8e04769d13e1c282fedf7333eac
     path: hg19/annotation/gnomad/gnomad_SNP_0.001_target.annotated.interval_list
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/gnomad_SNP_0.001_target.annotated.interval_list
 gatk_denoise_read_counts:
   normal_reference:
+    checksum: null
+    path: pipelines/gms560/pon/gatk_cnv_novaseqX_GMS-Solid_Uppsala_8_hg38.hdf5
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/PoN/gatk_cnv_novaseqX_GMS-Solid_Uppsala_8_hg38.hdf5
+  normal_reference_2:
     checksum: cd7bc3c988141ac900156beb19e1f12a
     path: pipelines/gms560/pon/gatk_cnv_xleap_ns2000_22.hdf5
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/PoN/gatk_cnv_xleap_ns2000_22.hdf5
-  normal_reference_ctdna:
-    checksum: 81193576df0b1edd5735d8413d54ea87
-    path: pipelines/gms560/pon/gatk_cnv_cfDNA_nextseq2000_24.hdf5
-    type: file
-    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/PoN/gatk_cnv_cfDNA_nextseq2000_24.hdf5
   normal_reference_gatk_cnv_cfDNA_nextseq2000_24_260928_hdf5:
     checksum: null
     path: pipelines/gms560/pon/gatk_cnv_cfDNA_nextseq2000_24_260928.hdf5
@@ -491,6 +684,16 @@ gatk_denoise_read_counts:
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/PoN/gatk_cnv_novaseqX_24_updated.hdf5
 gatk_get_pileup_summaries:
+  sites:
+    checksum: null
+    path: hg19/annotation/gnomad/GMS_Solid_backbone_GnomAD_sites.fixed.vcf.gz
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/GMS_Solid_backbone_GnomAD_sites.fixed.vcf.gz
+  sites_tbi:
+    checksum: null
+    path: hg19/annotation/gnomad/GMS_Solid_backbone_GnomAD_sites.fixed.vcf.gz.tbi
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/GMS_Solid_backbone_GnomAD_sites.fixed.vcf.gz.tbi
   variants_tbi:
     checksum: a52fae234aab2fb4f0d46963f7e6de09
     path: hg19/annotation/gnomad/small_exac_common_3.hg19.vcf.gz.tbi
@@ -502,6 +705,17 @@ gene_fuse:
     path: pipelines/gms560/misc/GMS560_fusion_w_pool2.hg19.221117.csv
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/gene_fuse/GMS560_fusion_w_pool2.hg19.221117.csv
+  genes_2:
+    checksum: null
+    path: pipelines/gms560/misc/GMS560_fusion_w_pool2.hg38.221117.csv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/gene_fuse/GMS560_fusion_w_pool2.hg38.221117.csv
+hotspot_annotation:
+  hotspots:
+    checksum: null
+    path: pipelines/gms560/gene_panels/Hotspots_combined_regions_nodups.20260304_hg38.csv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/Hotspots_combined_regions_nodups.20260304_hg38.csv
 hotspot_report:
   hotspot_mutations:
     checksum: 7d45e0362e641b3df0cabf700820adba
@@ -568,7 +782,88 @@ hotspot_report:
     path: pipelines/gms560/gene_panels/Mutations_VAS_20260610.csv
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/Mutations_VAS_20260610.csv
+hotspot_report_hotspot_mutations:
+  BRC:
+    checksum: null
+    path: pipelines/gms560/gene_panels/Mutations_Breast_20260223_hg38.csv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/Mutations_Breast_20260223_hg38.csv
+  CNS:
+    checksum: null
+    path: pipelines/gms560/gene_panels/Mutations_CNS_20260708_hg38.csv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/Mutations_CNS_20260708_hg38.csv
+  CRC:
+    checksum: null
+    path: pipelines/gms560/gene_panels/Mutations_Colon_20260223_hg38.csv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/Mutations_Colon_20260223_hg38.csv
+  ENC:
+    checksum: null
+    path: pipelines/gms560/gene_panels/Mutations_ENC_20260302_hg38.csv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/Mutations_ENC_20260302_hg38.csv
+  GIS:
+    checksum: null
+    path: pipelines/gms560/gene_panels/Mutations_Gist_20260304_hg38.csv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/Mutations_Gist_20260304_hg38.csv
+  GMS560:
+    checksum: null
+    path: pipelines/gms560/gene_panels/Mutations_GMS560_20260708_hg38.csv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/Mutations_GMS560_20260708_hg38.csv
+  LUN:
+    checksum: null
+    path: pipelines/gms560/gene_panels/Mutations_Lung_20260223_hg38.csv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/Mutations_Lung_20260223_hg38.csv
+  MEL:
+    checksum: null
+    path: pipelines/gms560/gene_panels/Mutations_Melanom_20260305_hg38.csv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/Mutations_Melanom_20260305_hg38.csv
+  PIK:
+    checksum: null
+    path: pipelines/gms560/gene_panels/Mutations_PIK_20260223_hg38.csv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/Mutations_PIK_20260223_hg38.csv
+  TYR:
+    checksum: null
+    path: pipelines/gms560/gene_panels/Mutations_MTC_20260223_hg38.csv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/Mutations_MTC_20260223_hg38.csv
+  URO:
+    checksum: null
+    path: pipelines/gms560/gene_panels/Mutations_URO_20260223_hg38.csv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/Mutations_URO_20260223_hg38.csv
+  VAS:
+    checksum: null
+    path: pipelines/gms560/gene_panels/Mutations_VAS_20260223_hg38.csv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/Mutations_VAS_20260223_hg38.csv
 ichorcna_offtarget_run:
+  centromere:
+    checksum: null
+    path: unclassified/gms560/GRCh38.centromere.txt
+    type: file
+    url: file:/data/ref_genomes/GRCh38/GRCh38-GIABv3/ichorcna_offtarget/GRCh38.centromere.txt
+  gc_wig:
+    checksum: null
+    path: unclassified/gms560/gc_hg38_100kb.wig
+    type: file
+    url: file:/data/ref_genomes/GRCh38/GRCh38-GIABv3/ichorcna_offtarget/gc_hg38_100kb.wig
+  map_wig:
+    checksum: null
+    path: unclassified/gms560/map_hg38_100kb.wig
+    type: file
+    url: file:/data/ref_genomes/GRCh38/GRCh38-GIABv3/ichorcna_offtarget/map_hg38_100kb.wig
+  normal_panel:
+    checksum: null
+    path: pipelines/gms560/pon/ichorcna_offtarget_novaseqX_GMS-Solid_Uppsala_8_hg38.rds
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/PoN/ichorcna_offtarget_novaseqX_GMS-Solid_Uppsala_8_hg38.rds
   normal_panel_ichorcna_offtarget_cfDNA_nextseq2000_24_rds:
     checksum: null
     path: pipelines/gms560/pon/ichorcna_offtarget_cfDNA_nextseq2000_24.rds
@@ -595,6 +890,11 @@ juli_annotate:
     path: hg19/annotation/refgene/refGene_hg19.txt
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/juli/refGene_hg19.txt
+  ref_genes_2:
+    checksum: null
+    path: GRCh38/annotation/refgene/refGene_hg38.txt
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/juli/refGene_hg38.txt
   uniprot:
     checksum: 930a8899a7b3451adb7f553340febef6
     path: hg19/annotation/other/HGNC_GeneName_UniProtID_160524.txt
@@ -606,17 +906,23 @@ juli_call:
     path: hg19/annotation/other/gap_hg19.txt
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/juli/gap_hg19.txt
+  gap_file_2:
+    checksum: null
+    path: GRCh38/annotation/other/gap_hg38.txt
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/juli/gap_hg38.txt
+jumble_reference:
+  annotation:
+    checksum: null
+    path: GRCh38/annotation/ensembl/jumble_annotation_hg38_ensembl116.RDS
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/jumble/jumble_annotation/jumble_annotation_hg38_ensembl116.RDS
 jumble_run:
   normal_reference:
-    checksum: 2f43cf9f23726be27511641e8fe9262d
-    path: pipelines/gms560/pon/jumble_xleap_ns2000_22.PoN.RDS
+    checksum: null
+    path: pipelines/gms560/pon/jumble_novaseqX_GMS-Solid_Uppsala_8_hg38_261007.RDS
     type: file
-    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/jumble/jumble_xleap_ns2000_22.PoN.RDS
-  normal_reference_ctdna:
-    checksum: 36e9bcef8f162cad3a34d09b884584a3
-    path: pipelines/gms560/pon/jumble_cfDNA_nextseq2000_24.RDS
-    type: file
-    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/jumble/jumble_cfDNA_nextseq2000_24.RDS
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/jumble/jumble_novaseqX_GMS-Solid_Uppsala_8_hg38_261007.RDS
   normal_reference_jumble_cfDNA_nextseq2000_24_260928_RDS:
     checksum: null
     path: pipelines/gms560/pon/jumble_cfDNA_nextseq2000_24_260928.RDS
@@ -632,13 +938,13 @@ jumble_run:
     path: pipelines/gms560/pon/jumble_novaseqX_24_260925.RDS
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/jumble/jumble_novaseqX_24_260925.RDS
-  normal_reference_novaseqX:
-    checksum: 0f513e596e78473c1dc424bf7c53c783
-    path: pipelines/gms560/pon/jumble_novaseqX_24_updated.RDS
-    type: file
-    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/jumble/jumble_novaseqX_24_updated.RDS
 manta_config_t:
   extra:
+    checksum: null
+    path: pipelines/gms560/capture_kits/GMS_Solid_target_annotated_hg38.padded.bed.gz
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/GMS_Solid_target_annotated_hg38.padded.bed.gz
+  extra_2:
     checksum: b8f464f2af0d71c4e91fcdbd90378b6d
     path: pipelines/gms560/capture_kits/pool1_pool2.sort.merged.padded20.cnv200.hg19.split_fusion_genes.210608.bed.gz
     type: file
@@ -649,11 +955,22 @@ manta_config_t:
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/pool1_pool2.sort.merged.padded20.cnv200.hg19.split_fusion_genes.210608.bed.gz.tbi
 merge_cnv_json:
+  annotations:
+    '1':
+      checksum: null
+      path: pipelines/gms560/capture_kits/cnv_loh_genes_hg38.bed
+      type: file
+      url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/cnv_loh_genes_hg38.bed
   cytobands:
     checksum: 64de0499795484f1b70410a4cdd3d06f
     path: hg19/annotation/other/cytoBand.hg19.txt
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/cytoBand.hg19.txt
+  cytobands_2:
+    checksum: null
+    path: GRCh38/annotation/other/cytoBand.hg38.no_alt_chr.txt
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/cytoBand.hg38.no_alt_chr.txt
 msisensor:
   PoN:
     checksum: 5f511893b13fa5a4e56ac184381c3662
@@ -667,27 +984,32 @@ msisensor_pro:
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/PoN/Msisensor_pro_reference_cfDNA_nextseq2000_24_260928.list_baseline
 msisensor_pro_filter_sites:
-  PoN_ctdna:
-    checksum: b27a884afd4dc6bd805a0e793288a462
-    path: pipelines/gms560/pon/Msisensor_pro_reference_cfDNA_nextseq2000_24.list_baseline
+  PoN:
+    checksum: null
+    path: pipelines/gms560/pon/Msisensor_pro_reference_novaseqX_GMS-Solid_Uppsala_8_hg38.list_baseline
     type: file
-    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/PoN/Msisensor_pro_reference_cfDNA_nextseq2000_24.list_baseline
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/PoN/Msisensor_pro_reference_novaseqX_GMS-Solid_Uppsala_8_hg38.list_baseline
   PoN_novaseqX:
     checksum: 2f6f7b35f34bd645772c9c3552160723
     path: pipelines/gms560/pon/Msisensor_pro_reference_novaseqX_24_updated.list_baseline
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/PoN/Msisensor_pro_reference_novaseqX_24_updated.list_baseline
   msi_sites_bed:
+    checksum: null
+    path: pipelines/gms560/capture_kits/GMS_Solid_target_annotated_hg38.MSI.bed
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/GMS_Solid_target_annotated_hg38.MSI.bed
+  msi_sites_bed_2:
     checksum: 74c4fddf7928902c7b107673551b2c8b
     path: pipelines/gms560/capture_kits/SelectedMSIloci2019Sorted.bed
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/SelectedMSIloci2019Sorted.bed
 purecn:
-  extra_ctDNA:
-    checksum: 4fae05f2c27139ae11c6102c154cdb2c
-    path: pipelines/gms560/pon/mapping_bias_cfDNA_nextseq2000_24.rds
+  extra:
+    checksum: null
+    path: pipelines/gms560/pon/mapping_bias_novaseqX_GMS-Solid_Uppsala_8_hg38.rds
     type: file
-    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/purecn/mapping_bias_cfDNA_nextseq2000_24.rds
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/purecn/mapping_bias_novaseqX_GMS-Solid_Uppsala_8_hg38.rds
   extra_mapping_bias_cfDNA_nextseq2000_24_260928_rds:
     checksum: null
     path: pipelines/gms560/pon/mapping_bias_cfDNA_nextseq2000_24_260928.rds
@@ -699,15 +1021,15 @@ purecn:
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/purecn/mapping_bias_novaseqX_24_updated.rds
   intervals:
+    checksum: null
+    path: pipelines/gms560/capture_kits/targets_twist-GMS-Solid_hg38_25000_intervals.txt
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/purecn/targets_twist-GMS-Solid_hg38_25000_intervals.txt
+  intervals_2:
     checksum: a19ef4a67f3d370daaac4890fae25097
     path: pipelines/gms560/capture_kits/targets_twist-gms-st_hg19_25000_xleap_intervals.txt
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/purecn/targets_twist-gms-st_hg19_25000_xleap_intervals.txt
-  intervals_ctdna:
-    checksum: a19ef4a67f3d370daaac4890fae25097
-    path: pipelines/gms560/capture_kits/targets_twist-gms-st_hg19_25000_cfDNA_intervals.txt
-    type: file
-    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/purecn/targets_twist-gms-st_hg19_25000_cfDNA_intervals.txt
   intervals_novaseqX:
     checksum: a19ef4a67f3d370daaac4890fae25097
     path: pipelines/gms560/capture_kits/targets_twist-gms-st_hg19_25000_novaseqX_24_updated_intervals.txt
@@ -724,15 +1046,15 @@ purecn:
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/purecn/mapping_bias_xleap_ns2000_22.rds
   normaldb:
+    checksum: null
+    path: pipelines/gms560/pon/normalDB_novaseqX_GMS-Solid_Uppsala_8_hg38.rds
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/purecn/normalDB_novaseqX_GMS-Solid_Uppsala_8_hg38.rds
+  normaldb_2:
     checksum: 7be33a28f942b43a97ba99b84a472294
     path: pipelines/gms560/pon/normalDB_xleap_ns2000_22.rds
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/purecn/normalDB_xleap_ns2000_22.rds
-  normaldb_ctDNA:
-    checksum: 911805d988fb18f4777295a34e1502af
-    path: pipelines/gms560/pon/normalDB_cfDNA_nextseq2000_24.rds
-    type: file
-    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/purecn/normalDB_cfDNA_nextseq2000_24.rds
   normaldb_normalDB_cfDNA_nextseq2000_24_260928_rds:
     checksum: null
     path: pipelines/gms560/pon/normalDB_cfDNA_nextseq2000_24_260928.rds
@@ -749,16 +1071,16 @@ reference:
     path: pipelines/gms560/pon/artifact_panel_nextseq2000_combo_53.tsv
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/Artifact/artifact_panel_nextseq2000_combo_53.tsv
+  artifacts_2:
+    checksum: null
+    path: pipelines/gms560/pon/artifact_panel_novaseqX_GMS-Solid_Uppsala_8_hg38.tsv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/Artifact/artifact_panel_novaseqX_GMS-Solid_Uppsala_8_hg38.tsv
   artifacts_artifact_panel_cfDNA_nextseq2000_24_260928_tsv:
     checksum: null
     path: pipelines/gms560/pon/artifact_panel_cfDNA_nextseq2000_24_260928.tsv
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/Artifact/artifact_panel_cfDNA_nextseq2000_24_260928.tsv
-  artifacts_ctdna:
-    checksum: d790c02d57315237e0b0297a9b56c3bb
-    path: pipelines/gms560/pon/artifact_panel_cfDNA_nextseq2000_24.tsv
-    type: file
-    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/Artifact/artifact_panel_cfDNA_nextseq2000_24.tsv
   artifacts_novaseqX:
     checksum: 76647f5a454a4bd5c5fc26b1fd20931b
     path: pipelines/gms560/pon/artifact_panel_novaseqX_24_updated.tsv
@@ -769,22 +1091,37 @@ reference:
     path: pipelines/gms560/pon/background_panel_nextseq2000_23_dp500_af015.tsv
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/Background/background_panel_nextseq2000_23_dp500_af015.tsv
+  background_2:
+    checksum: null
+    path: pipelines/gms560/pon/background_panel_novaseqX_GMS-Solid_Uppsala_8_hg38.tsv
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/Background/background_panel_novaseqX_GMS-Solid_Uppsala_8_hg38.tsv
   background_background_panel_cfDNA_nextseq2000_24_260928_tsv:
     checksum: null
     path: pipelines/gms560/pon/background_panel_cfDNA_nextseq2000_24_260928.tsv
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/Background/background_panel_cfDNA_nextseq2000_24_260928.tsv
-  background_ctdna:
-    checksum: 0548ce3c202b779568011f35d4055ec6
-    path: pipelines/gms560/pon/background_panel_cfDNA_nextseq2000_24.tsv
-    type: file
-    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/Background/background_panel_cfDNA_nextseq2000_24.tsv
   background_novaseqX:
     checksum: db686c06b0741ceb20efa454559484be
     path: pipelines/gms560/pon/background_panel_novaseqX_24_updated.tsv
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/Background/background_panel_novaseqX_24_updated.tsv
+  design_bed:
+    checksum: null
+    path: pipelines/gms560/capture_kits/GMS_Solid_target_annotated_hg38.padded.bed
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/GMS_Solid_target_annotated_hg38.padded.bed
+  design_intervals:
+    checksum: null
+    path: pipelines/gms560/capture_kits/GMS_Solid_target_annotated_hg38.padded.interval_list
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/GMS_Solid_target_annotated_hg38.padded.interval_list
   design_intervals_gatk_cnv:
+    checksum: null
+    path: pipelines/gms560/capture_kits/gatk.preprocessed.novaseqX_GMS-Solid_Uppsala_8_hg38.interval_list
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/gatk.preprocessed.novaseqX_GMS-Solid_Uppsala_8_hg38.interval_list
+  design_intervals_gatk_cnv_2:
     checksum: b3dbb69ea4adeed19c01de0896295fa3
     path: pipelines/gms560/capture_kits/gatk.preprocessed.xleap_ns2000_22.interval_list
     type: file
@@ -794,6 +1131,36 @@ reference:
     path: pipelines/gms560/capture_kits/gatk.preprocessed.cfDNA_nextseq2000_24_260928.interval_list
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/gatk.preprocessed.cfDNA_nextseq2000_24_260928.interval_list
+  design_intervals_rna:
+    checksum: null
+    path: pipelines/gms560/capture_kits/Twist_RNA_Design5.annotated.hg38.interval_list
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_RNA_DATA/bed/Twist_RNA_Design5.annotated.hg38.interval_list
+  dict:
+    checksum: null
+    path: GRCh38/genome/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.dict
+    type: file
+    url: file:/data/ref_genomes/GRCh38/GRCh38-GIABv3/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.dict
+  fai:
+    checksum: null
+    path: GRCh38/genome/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.fai
+    type: file
+    url: file:/data/ref_genomes/GRCh38/GRCh38-GIABv3/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.fai
+  fasta_2bit:
+    checksum: null
+    path: GRCh38/genome/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.2bit
+    type: file
+    url: file:/data/ref_genomes/GRCh38/GRCh38-GIABv3/GRCh38_GIABv3_no_alt_analysis_set_maskedGRC_decoys_MAP2K3_KMT2C_KCNJ18.fasta.2bit
+  fasta_rna:
+    checksum: null
+    path: GRCh38/annotation/ctat/ref_genome.fa
+    type: file
+    url: file:/data/ref_genomes/GRCh38/star_fusion/GRCh38_gencode_v37_CTAT_lib_Mar012021.plug-n-play/ctat_genome_lib_build_dir/ref_genome.fa
+  fasta_rna_fai:
+    checksum: null
+    path: GRCh38/annotation/ctat/ref_genome.fa.fai
+    type: file
+    url: file:/data/ref_genomes/GRCh38/star_fusion/GRCh38_gencode_v37_CTAT_lib_Mar012021.plug-n-play/ctat_genome_lib_build_dir/ref_genome.fa.fai
 references:
   2bit:
     checksum: e770665c5085271205b4603ddf615314
@@ -810,11 +1177,6 @@ references:
     path: pipelines/gms560/capture_kits/pool1_pool2.sort.merged.padded20.cnv200.hg19.split_fusion_genes.MUC6_31_rm.exon_only.reannotated.210608.interval_list
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/pool1_pool2.sort.merged.padded20.cnv200.hg19.split_fusion_genes.MUC6_31_rm.exon_only.reannotated.210608.interval_list
-  design_intervals_gatk_cnv_ctdna:
-    checksum: b3dbb69ea4adeed19c01de0896295fa3
-    path: pipelines/gms560/capture_kits/gatk.preprocessed.cfDNA_nextseq2000_24.interval_list
-    type: file
-    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/gatk.preprocessed.cfDNA_nextseq2000_24.interval_list
   design_intervals_gatk_cnv_novaseqX:
     checksum: b3dbb69ea4adeed19c01de0896295fa3
     path: pipelines/gms560/capture_kits/gatk.preprocessed.novaseqX_24_updated.interval_list
@@ -832,11 +1194,6 @@ references:
     url: file:/data/ref_genomes/hg19/bwa/BWA_0.7.10_refseq/hg19.with.mt.dict
   fai:
     checksum: 6071b578df509d097874b3e58a1a9fc6
-    path: unclassified/gms560/hg19.with.mt.fai
-    type: file
-    url: file:/data/ref_genomes/hg19/bwa/BWA_0.7.10_refseq/hg19.with.mt.fai
-  fai_2:
-    checksum: 6071b578df509d097874b3e58a1a9fc6
     path: hg19/genome/hg19.with.mt/hg19.with.mt.fasta.fai
     type: file
     url: file:/data/ref_genomes/hg19/bwa/BWA_0.7.10_refseq/hg19.with.mt.fai
@@ -851,6 +1208,11 @@ report_fusions:
     path: pipelines/gms560/capture_kits/Twist_RNA_fusionpartners.bed
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_RNA_DATA/bed/Twist_RNA_fusionpartners.bed
+  annotation_bed_2:
+    checksum: null
+    path: pipelines/gms560/capture_kits/Twist_RNA_fusionpartners_hg38.bed
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_RNA_DATA/bed/Twist_RNA_fusionpartners_hg38.bed
   fp_fusions:
     checksum: 3886104b8c9c0c73ec8edb40b8d1428d
     path: pipelines/gms560/misc/filter_rna_fusions_20240923.txt
@@ -868,6 +1230,11 @@ scanitd:
     path: pipelines/gms560/capture_kits/scanITD_regions.bed
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/scanITD_regions.bed
+  region_bed_2:
+    checksum: null
+    path: pipelines/gms560/capture_kits/scanITD_regions.hg38.bed
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/scanITD_regions.hg38.bed
 somalier:
   sites:
     checksum: c5793a3415eea1bb71b38816e27d7398
@@ -875,8 +1242,24 @@ somalier:
     requires_index: false
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/sites.hg19.vcf.gz
+somalier_ungrouped_extract:
+  sites:
+    checksum: null
+    path: GRCh38/annotation/somalier/sites.hg38.vcf.gz
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/sites.hg38.vcf.gz
+  sites_tbi:
+    checksum: null
+    path: GRCh38/annotation/somalier/sites.hg38.vcf.gz.tbi
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/sites.hg38.vcf.gz.tbi
 star:
   genome_index:
+    checksum: null
+    path: GRCh38/index/star/v2.7.10a_GRCh38-GIABv3
+    type: file
+    url: file:/data/ref_data/star/v2.7.10a_GRCh38-GIABv3
+  genome_index_2:
     content_checksum:
       v2.7.10a_hg19/Genome: c909cdcd92394b388b6c4d59114fb020
       v2.7.10a_hg19/SA: 90569083f6334b60f98990b345ef30d5
@@ -953,6 +1336,11 @@ svdb_query:
     path: pipelines/gms560/pon/all_TN_292_svdb_0.8_20220505.vcf
     type: file
     url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/SVDB/all_TN_292_svdb_0.8_20220505.vcf
+  db_string_2:
+    checksum: null
+    path: pipelines/gms560/pon/normal_novaseqX_GMS-Solid_Uppsala_8_hg38.vcf
+    type: file
+    url: file:/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/SVDB/normal_novaseqX_GMS-Solid_Uppsala_8_hg38.vcf
 tmb:
   filter_genes:
     checksum: c1a958320451fab1200ab769d963d4c6
