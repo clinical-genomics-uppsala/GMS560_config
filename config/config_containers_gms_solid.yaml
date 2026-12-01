@@ -1,0 +1,16 @@
+# ---------------------------------------------------------------------------
+#  Containrar för de regler som Twist_Solid (GMS, upstream) själv sätter.
+#
+#  Twist_Solid ägs av GMS och patchas inte. Dess config har docker-URI:er;
+#  här finns samma regler med containrar från CGU:s containerbibliotek (D10).
+#  Genererad ur Twist_Solid v1.11.1 config/config.data.hg38.GMS-Solid.yaml av tools/gen_gms560_containers.py;
+#  kör om vid uppgradering av workflow-versionen.
+#  Läggs EFTER config_containers.yaml och datafilen i profilens configfiles;
+#  datafilen sätter egna containrar (t.ex. vep 113.0) som annars skrivs över.
+# ---------------------------------------------------------------------------
+
+jumble_run:
+  container: "{{CONTAINER_DIR}}/hydragenetics__jumble_0.5.4.sif"
+
+vep:
+  container: "{{CONTAINER_DIR}}/hydragenetics__vep_113.0.sif"

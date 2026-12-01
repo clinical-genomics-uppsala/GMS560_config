@@ -1,11 +1,11 @@
 # ---------------------------------------------------------------------------
-#  Containrar for de regler som Twist_Solid (GMS, upstream) sjalv satter.
+#  Containrar för de regler som Twist_Solid (GMS, upstream) själv sätter.
 #
-#  Twist_Solid agas av GMS och patchas inte. Dess config/config.yaml har
-#  docker-URI:er; har finns samma regler med containrar fran CGU:s
-#  containerbibliotek (D10). Genererad ur Twist_Solid v1.9.2 config/config.yaml;
-#  kor om vid uppgradering av workflow-versionen (tools/gen_gms560_containers.py).
-#  Laggs EFTER config/config.yaml i profilernas configfiles.
+#  Twist_Solid ägs av GMS och patchas inte. Dess config har docker-URI:er;
+#  här finns samma regler med containrar från CGU:s containerbibliotek (D10).
+#  Genererad ur Twist_Solid v1.11.1 config/config.yaml av tools/gen_gms560_containers.py;
+#  kör om vid uppgradering av workflow-versionen.
+#  Läggs EFTER config/config.yaml i profilernas configfiles.
 # ---------------------------------------------------------------------------
 
 default_container: "{{CONTAINER_DIR}}/hydragenetics__common_4.1.1.sif"

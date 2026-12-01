@@ -1,9 +1,9 @@
-# Genererad av tools/gen_container_manifest.py ur Twist_Solid v1.9.2 config/config.yaml
-# (workflow-repot agas av GMS och har kvar docker-URI:er; config/config_containers.yaml
-# har motsvarande {{CONTAINER_DIR}}-sif). Optitype 1.3.5 ar bortkommenterad uppstroms
-# och saknas har med flit.
+# Genererad av tools/gen_gms560_containers.py ur Twist_Solid v1.11.1 config/config.yaml och
+# config/config.data.hg38.GMS-Solid.yaml (workflow-repot ägs av GMS och har kvar
+# docker-URI:er; config/config_containers*.yaml har motsvarande {{CONTAINER_DIR}}-sif).
+# Kommenterade URI:er upstream (t.ex. optitype 1.3.5) saknas här med flit.
 # Sif-namnen följer CGU:s offline-cache-konvention på Miarka.
-# Kör om verktyget när config ändras; CI kontrollerar med --check.
+# Kör om verktyget vid ny workflow-version; CI kontrollerar med --check.
 
 containers:
   arriba:
@@ -114,9 +114,12 @@ containers:
   vardict:
     source: docker://hydragenetics/vardict:1.8.3
     sif: hydragenetics__vardict_1.8.3.sif
-  vep:
+  vep_105:
     source: docker://hydragenetics/vep:105
     sif: hydragenetics__vep_105.sif
+  vep_113_0:
+    source: docker://hydragenetics/vep:113.0
+    sif: hydragenetics__vep_113.0.sif
   vt:
     source: docker://hydragenetics/vt:2015.11.10
     sif: hydragenetics__vt_2015.11.10.sif
