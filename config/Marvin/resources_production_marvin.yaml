@@ -97,6 +97,10 @@ juli_call:
 jumble_run:
   threads: 5
 
+topo_predict:
+  threads: 4
+  mem_mb: 32768
+
 vardict:
   time: "48:00:00"
 
