@@ -27,9 +27,6 @@ gatk_denoise_read_counts:
 jumble_run:
   normal_reference: "{{PROJECT_PON_DATA}}/GMS560/PoN/jumble_combined_62_260925.RDS"
 
-msisensor_pro:
-  PoN: "{{PROJECT_PON_DATA}}/GMS560/PoN/Msisensor_pro_reference_xleap_ns2000_22.list_baseline"
-
 msisensor_pro_filter_sites:
   PoN: "{{PROJECT_PON_DATA}}/GMS560/PoN/Msisensor_pro_reference_xleap_ns2000_22.list_baseline"
 
@@ -44,3 +41,6 @@ purecn_coverage:
 seqtk_subsample:
   nr_reads: 150000000
   nr_reads_rna: 30000000
+
+topo_predict:
+  shap_permutations: 4

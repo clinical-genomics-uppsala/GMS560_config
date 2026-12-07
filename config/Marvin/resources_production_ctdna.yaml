@@ -82,5 +82,9 @@ jumble_run:
 optitype:
   time: "8:00:00"
 
+topo_predict:
+  threads: 4
+  mem_mb: 32768
+
 vardict:
   time: "48:00:00"
