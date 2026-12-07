@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.36.0](https://github.com/clinical-genomics-uppsala/GMS560_config/compare/v1.35.0...v1.36.0) (2026-12-07)
+
+
+### Features
+
+* add TOPO resources and skip TOPO SHAP in prio ([aad3957](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/aad3957a196ff48862e333873a7eb6c2c3cd2882))
+* add TOPO resources to Miarka and BERK ([554e7cd](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/554e7cde5e526519d62ea62232a568127dd98e7a))
+* TOPO CUP analysis ([c05b26a](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/c05b26a9b6ab1fd6bda27ca6e084348fd9732bbf))
+* TOPO SHAP on in cluster production configs ([49c8eb9](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/49c8eb9f7122bf180f6333dd047331b6596d2a5a))
+
+
+### Bug Fixes
+
+* correct config paths in Berk prio profiles ([2889106](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/2889106e053213b33fc86ef640c9e9606aa6b129))
+
 ## [1.35.0](https://github.com/clinical-genomics-uppsala/GMS560_config/compare/v1.34.0...v1.35.0) (2026-11-12)
 
 
