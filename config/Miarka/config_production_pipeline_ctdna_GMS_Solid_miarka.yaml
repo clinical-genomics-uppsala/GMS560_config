@@ -1,0 +1,21 @@
+# GMS-Solid (hg38) ctDNA. Loaded after twist_solid's config.data.hg38.GMS-Solid.yaml and
+# config.data.ctdna.hg38.GMS-Solid.yaml, replacing config_production_pipeline_miarka.yaml, whose
+# GMS560 hg19 panel files must not override the GMS-Solid ones.
+# PoN, background and artifact files come from the ctDNA data config (GMS-Solid FFPE placeholders).
+PROJECT_DESIGN_DATA: "/proj/ngi2024001/nobackup/bin/wp1_gms560/design_and_ref_files"
+PROJECT_PON_DATA: "/proj/ngi2024001/nobackup/bin/wp1_gms560/design_and_ref_files"
+PROJECT_REF_DATA: "/proj/ngi2024001/nobackup/bin/wp1_gms560/design_and_ref_files"
+
+hydra_local_path: "/proj/ngi2024001/nobackup/bin/wp1_gms560/twist_solid/Twist_Solid_${TAG_OR_BRANCH}/hydra-genetics"
+
+resources: "GMS560_config/config/Miarka/resources_production_miarka.yaml"
+
+general_report: "config/reports/general_report.umi.yaml"
+
+subsample: "seqtk"
+
+seqtk_subsample:
+  nr_reads: 200000000
+
+topo_predict:
+  shap_permutations: 4
