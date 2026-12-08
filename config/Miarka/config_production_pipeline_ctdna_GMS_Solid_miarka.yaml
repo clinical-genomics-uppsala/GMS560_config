@@ -16,6 +16,3 @@ subsample: "seqtk"
 
 seqtk_subsample:
   nr_reads: 200000000
-
-topo_predict:
-  shap_permutations: 4
