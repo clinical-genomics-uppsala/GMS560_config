@@ -1,0 +1,39 @@
+# ctDNA on top of config_production_pipeline_marvin_GMS_Solid.yaml.
+# PoN, background and artifact files are inherited from the GMS-Solid FFPE config until cfDNA panels exist.
+resources: "GMS560_config/config/Marvin/resources_production_ctdna.yaml"
+
+general_report: "config/reports/general_report.umi.yaml"
+
+fragmentomics_fragment_length_patient_score:
+  reference_set: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/vessies_reference_set.txt"
+
+fragmentomics_metrics:
+  canonical_cds_bed: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/fragmentomics/GMS560_canonical_exons.hg38.bed"
+  exon_sizes: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/fragmentomics/UCSC_hg38_exon_sizes.tsv"
+  tfbs_midpoints: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/fragmentomics/Homo_sapiens_meta_clusters_hg38_midpoint_top5k_sorted.bed.gz"
+  atac_peaks: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/fragmentomics/TCGA_ATAC_peak.all.probeMap.simple.hg38.bed"
+  exon_strand_mapping: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/fragmentomics/GMS560_canonical_exons.hg38.bed"
+
+msisensor_pro:
+  # TODO: replace with GMS-Solid cfDNA PoN
+  PoN: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/PoN/Msisensor_pro_reference_novaseqX_GMS-Solid_Uppsala_8_hg38.list_baseline"
+
+tmb_umi:
+  # TODO: replace with GMS-Solid cfDNA artifact panel
+  artifacts: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/Artifact/artifact_panel_novaseqX_GMS-Solid_Uppsala_8_hg38.tsv"
+  filter_genes: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/tmb_filter_genes.txt"
+  filter_regions:
+    - "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/annotation/ENCODE_problematic_regions_hg38.bed"
+    - "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/annotation/segmental_dup_regions_hg38.bed"
+    - "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/annotation/simple_repeat_regions_hg38.bed"
+    - "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/annotation/windowmaskSdust_repetetive_regions_hg38.bed"
+
+tmb_cnv_aware_umi:
+  # TODO: replace with GMS-Solid cfDNA artifact panel
+  artifacts: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/Artifact/artifact_panel_novaseqX_GMS-Solid_Uppsala_8_hg38.tsv"
+  filter_genes: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/tmb_filter_genes.txt"
+  filter_regions:
+    - "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/annotation/ENCODE_problematic_regions_hg38.bed"
+    - "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/annotation/segmental_dup_regions_hg38.bed"
+    - "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/annotation/simple_repeat_regions_hg38.bed"
+    - "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/annotation/windowmaskSdust_repetetive_regions_hg38.bed"
