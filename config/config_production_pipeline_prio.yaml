@@ -1,5 +1,1 @@
 general_report: "config/reports/general_report.prio.yaml"
-
-# TOPO without SHAP in prio, so the report is not delayed (SHAP takes about an hour per sample)
-topo_predict:
-  shap_permutations: 0
