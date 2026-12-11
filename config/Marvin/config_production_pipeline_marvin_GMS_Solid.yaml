@@ -181,6 +181,9 @@ jumble_reference:
 jumble_run:
   normal_reference: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/jumble/jumble_novaseqX_GMS-Solid_Uppsala_8_hg38_261007.RDS"
 
+jumblecnv_run:
+  normal_reference: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/jumble/jumblecnv_novaseqX_GMS-Solid_Uppsala_8_hg38_261211.RDS"
+
 manta_config_t:
   extra: "--exome --callRegions /projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/bed/GMS_Solid_target_annotated_hg38.padded.bed.gz"
 
