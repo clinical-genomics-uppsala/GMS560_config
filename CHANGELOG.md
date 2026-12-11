@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.37.0](https://github.com/clinical-genomics-uppsala/GMS560_config/compare/v1.36.0...v1.37.0) (2026-12-11)
+
+
+### Features
+
+* add Berk and Miarka GMS-Solid ctDNA production profiles ([9f4dad0](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/9f4dad0e70d7aff33b297c91977463bce35db7af))
+* add GMSBC and GMSPRC coverage and mutations files ([498d8d7](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/498d8d776612a1d6bc795d05e20dad9a60a927ff))
+* add GMSBC and GMSPRC coverage and mutations files ([c99d171](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/c99d171e985070a77ffbb25311c4dea757c3ab03))
+* add jumblecnv PoN for GMS-Solid ([8f584c4](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/8f584c4d158d43e3a8f79b92f27505f6e028617b))
+* add jumblecnv PoN for GMS-Solid ([fbbf4d1](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/fbbf4d1fde93cb92a39bad9d7bb9ecc1fbc5aa9a))
+* add Marvin GMS-Solid ctDNA production profile ([2c8feb9](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/2c8feb9a162ceafe01df2a6744a7ae95c8f036c4))
+* add Marvin GMS-Solid ctDNA production profile ([9dda4e9](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/9dda4e9a35f0a8cbea8dd5277c76a56a7041011d))
+
 ## [1.36.0](https://github.com/clinical-genomics-uppsala/GMS560_config/compare/v1.35.0...v1.36.0) (2026-12-07)
 
 
