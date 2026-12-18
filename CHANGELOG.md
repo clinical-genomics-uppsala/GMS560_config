@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.38.0](https://github.com/clinical-genomics-uppsala/GMS560_config/compare/v1.37.0...v1.38.0) (2026-12-18)
+
+
+### Features
+
+* added fusion gene list based on mitelman to juli ([368a6f3](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/368a6f3be6377a8c2c5f2dbad76dafccebb488d3))
+* added fusion gene list based on mitelman to juli ([e848ff5](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/e848ff579d6761220a001722e17ec74271d41887))
+
 ## [1.37.0](https://github.com/clinical-genomics-uppsala/GMS560_config/compare/v1.36.0...v1.37.0) (2026-12-11)
 
 
