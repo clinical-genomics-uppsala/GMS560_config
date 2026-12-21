@@ -89,8 +89,8 @@ gene_fuse:
   mem_per_cpu: 6144
 
 juli_call:
-  threads: 10
-  mem_mb: 61440
+  threads: 4
+  mem_mb: 24576
   mem_per_cpu: 6144
   time: "12:00:00"
 

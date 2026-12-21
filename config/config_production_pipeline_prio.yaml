@@ -1,1 +1,4 @@
 general_report: "config/reports/general_report.prio.yaml"
+
+juli_call:
+  target_bed: "fusions/juli_target_bed/juli_target_bed.bed"
