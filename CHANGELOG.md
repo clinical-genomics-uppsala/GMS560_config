@@ -1,5 +1,24 @@
 # Changelog
 
+## [1.39.0](https://github.com/clinical-genomics-uppsala/GMS560_config/compare/v1.38.0...v1.39.0) (2026-12-21)
+
+
+### Features
+
+* Juli target bed prio ([443de79](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/443de7963a39eb41880f85fcb0a94e2fae90fdd0))
+
+
+### Bug Fixes
+
+* restore juli_call resources to 10 cores ([e4e0db9](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/e4e0db94d4139db0ed008dd5ff103e3fe07ef158))
+* restore juli_call resources to 10 cores ([a0755ff](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/a0755ff5a2205495ccefea83bb6d03dd054d2873))
+
+
+### Performance Improvements
+
+* decrease juli_call resources to 4 cores ([0c95869](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/0c9586965a4e71e800a641fef246bc0478beb04a))
+* use juli target bed for prio runs ([6cbdf0c](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/6cbdf0c8015dce0be3a3fbac53cff6d92de48612))
+
 ## [1.38.0](https://github.com/clinical-genomics-uppsala/GMS560_config/compare/v1.37.0...v1.38.0) (2026-12-18)
 
 
