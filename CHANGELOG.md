@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.40.1](https://github.com/clinical-genomics-uppsala/GMS560_config/compare/v1.40.0...v1.40.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* use FuSeq_WES gene white list with PAX8 and YAP1 corrected ([598b199](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/598b1991dc5010797affd651eabfd55b196ea27a))
+* use FuSeq_WES gene white list with PAX8 and YAP1 corrected ([455b583](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/455b583d84ac427be900812a9733a4a75ac6f00f))
+
 ## [1.40.0](https://github.com/clinical-genomics-uppsala/GMS560_config/compare/v1.39.0...v1.40.0) (2026-12-22)
 
 
