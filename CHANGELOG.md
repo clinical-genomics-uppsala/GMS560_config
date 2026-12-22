@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.40.0](https://github.com/clinical-genomics-uppsala/GMS560_config/compare/v1.39.0...v1.40.0) (2026-12-22)
+
+
+### Features
+
+* use validated cnv gene list with brca1 and brca2 ([0ae9547](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/0ae95479b5f67482b5b84638071c04247b8d4d68))
+* use validated cnv gene list with brca1 and brca2 ([92fb942](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/92fb942f0926eca12474c7a5e750320fe867bb69))
+
+
+### Documentation
+
+* add deterministic test run recipe for marvin ([12ed193](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/12ed193a6768c82b53291f778fcf8a2ff14e717f))
+* add deterministic test run recipe for marvin ([175cbf0](https://github.com/clinical-genomics-uppsala/GMS560_config/commit/175cbf0bb7a1c1be713c832bdd66568fbbddb7c4))
+
 ## [1.39.0](https://github.com/clinical-genomics-uppsala/GMS560_config/compare/v1.38.0...v1.39.0) (2026-12-21)
 
 
