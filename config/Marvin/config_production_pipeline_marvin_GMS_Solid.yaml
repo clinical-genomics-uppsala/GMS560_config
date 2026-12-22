@@ -100,13 +100,13 @@ exon_skipping:
 
 filter_fuseq_wes:
   gene_fusion_black_list: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/fuseq_wes/false_positive_fusion_pairs.txt" # Needs adaptions for GMS-Solid? Ok in first val.
-  gene_white_list: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/fuseq_wes/fuseq_wes_gene_white_list.txt" # Needs adaptions for GMS-Solid?
+  gene_white_list: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/fuseq_wes/fuseq_wes_gene_white_list_261222.txt" # Needs adaptions for GMS-Solid?
   transcript_black_list: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/fuseq_wes/fuseq_wes_transcript_black_list.txt" # Needs adaptions for GMS-Solid? Ok in first val.
   gtf: "/data/ref_genomes/GRCh38/gtf/hg38.refGene.gtf"
 
 filter_fuseq_wes_umi:
   gene_fusion_black_list: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/fuseq_wes/false_positive_fusion_pairs.txt" # Needs adaptions for GMS-Solid?
-  gene_white_list: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/fuseq_wes/fuseq_wes_gene_white_list.txt" # Needs adaptions for GMS-Solid?
+  gene_white_list: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/fuseq_wes/fuseq_wes_gene_white_list_261222.txt" # Needs adaptions for GMS-Solid?
   transcript_black_list: "/projects/wp1/nobackup/ngs/utveckling/Twist_DNA_DATA/fuseq_wes/fuseq_wes_transcript_black_list.txt" # Needs adaptions for GMS-Solid?
   gtf: "/data/ref_genomes/GRCh38/gtf/hg38.refGene.gtf"
 
